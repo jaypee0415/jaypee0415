@@ -14,10 +14,16 @@ I build software and electronics for small businesses, and I teach computer stud
 
 ### Projects
 
-- **Video Studio**: writes, animates, schedules, and posts short videos for small businesses with AI. `Python` `FastAPI` `JavaScript`
-- **Inno Vision**: a learning system with quizzes, grading, and attendance. `PHP` `MySQL` `Python`
-- **Innova**: a voice assistant for Windows. `C#` `.NET`
-- **Smart Receipt Scanner**: reads a paper receipt with the phone, then a cashier reviews it. `Android` `PHP` `MySQL`
+<table>
+<tr>
+<td width="50%"><img src="images/video-studio.svg" alt="Video Studio: makes and posts short videos with AI" width="100%"><br><sub>Python, FastAPI, JavaScript</sub></td>
+<td width="50%"><img src="images/inno-vision.svg" alt="Inno Vision: lessons, quizzes, grades, and attendance" width="100%"><br><sub>PHP, MySQL, Python</sub></td>
+</tr>
+<tr>
+<td width="50%"><img src="images/innova.svg" alt="Innova: a voice assistant for Windows" width="100%"><br><sub>C#, .NET</sub></td>
+<td width="50%"><img src="images/receipt-scanner.svg" alt="Smart Receipt Scanner: reads a paper receipt with the phone" width="100%"><br><sub>Android, PHP, MySQL</sub></td>
+</tr>
+</table>
 
 The code of these projects is private. Message me if you want to know more.
 
