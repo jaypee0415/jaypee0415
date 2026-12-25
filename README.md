@@ -10,7 +10,7 @@ I build software and electronics for small businesses, and I teach computer stud
 | **Desktop and mobile apps** | Windows and Android tools that save time at work |
 | **Electronics and IoT** | Sensors, alarms, and devices with ESP32 and Arduino |
 | **AI automation** | Tools that write, animate, and schedule short videos |
-| **Repair and support** | Computers, printers, and networks |
+| **Repair and support** | Laptops, desktops, and printers |
 
 ### Tools I use
 
