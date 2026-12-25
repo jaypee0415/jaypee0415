@@ -12,6 +12,15 @@ I build software and electronics for small businesses, and I teach computer stud
 | **AI automation** | Tools that write, animate, and schedule short videos |
 | **Repair and support** | Laptops, desktops, and printers |
 
+### Projects
+
+- **Video Studio**: writes, animates, schedules, and posts short videos for small businesses with AI. `Python` `FastAPI` `JavaScript`
+- **Inno Vision**: a learning system with quizzes, grading, and attendance. `PHP` `MySQL` `Python`
+- **Innova**: a voice assistant for Windows. `C#` `.NET`
+- **Smart Receipt Scanner**: reads a paper receipt with the phone, then a cashier reviews it. `Android` `PHP` `MySQL`
+
+The code of these projects is private. Message me if you want to know more.
+
 ### Tools I use
 
 `Python` `FastAPI` `PHP` `JavaScript` `C#` `VB.NET` `.NET` `MySQL` `Android` `Arduino` `ESP32`
